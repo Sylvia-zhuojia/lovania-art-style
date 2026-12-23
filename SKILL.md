@@ -11,7 +11,7 @@ This skill captures the art direction of the live Lovania project as observed on
 
 Make an original scene that feels like a page from a tactile memory storybook: a small, endearing character inside a much larger, strange and tender world. Use hand-painted watercolor/gouache washes, dry-brush grain, pencil or ink marks, translucent paper tooth, and soft luminous atmosphere. Let the image carry the emotion; copy or interface elements should be absent unless explicitly requested.
 
-The signature contrast is **deep ink-blue night + milky aqua/teal light + one warm star-yellow accent**, with occasional peach, butter-cream, moss, and lilac in gentle storybook scenes. The focal subject is often small in frame, surrounded by sweeping organic forms, floating fragments, bubbles, stars, or a quiet horizon.
+For luminous memory scenes, the signature contrast is **deep ink-blue night + milky aqua/teal light + one warm star-yellow accent**. Cozy scenes favor peach, butter-cream, moss, and warm wood; concept sheets favor a light paper ground and legible contours. Environmental subjects can be small in frame among sweeping organic forms and quiet horizons. Character sheets and close-ups need larger, readable subjects.
 
 ## Workflow
 
@@ -21,7 +21,7 @@ The signature contrast is **deep ink-blue night + milky aqua/teal light + one wa
 4. Describe medium and surface explicitly: layered watercolor/gouache, granulating washes, dry brush, colored-pencil contour, rough paper, soft bloom, imperfect edges.
 5. Add the palette and lighting relationship, then the composition and camera distance.
 6. Add the negative prompt. Reject cel-shaded anime, glossy 3D, photorealism, vector-clean shapes, hard gradients, plastic surfaces, generic fantasy armor, and UI text.
-7. Generate an original sample when validating the style. Inspect it at full size, compare it with the source art catalog, and make one targeted retry if it lacks the painted surface, small-character scale, or luminous memory feeling.
+7. Generate an original sample when validating the style. Inspect it at full size, compare it with the source art catalog, and make one targeted retry if it lacks the painted surface or the selected mode’s palette, scale, and lighting.
 
 ## Non-negotiables
 
@@ -34,6 +34,6 @@ The signature contrast is **deep ink-blue night + milky aqua/teal light + one wa
 
 ## Output check
 
-Before delivery, inspect the generated image and answer: does it read as watercolor/gouache on textured paper; is the character small and tender; is the palette led by ink blue, aqua, mist white, and one warm star; do the light and atmosphere feel remembered rather than cinematic-realistic; are the shapes handmade rather than vector-perfect? If two answers are no, revise the prompt and retry once.
+Before delivery, inspect the generated image against the selected mode and intended deliverable. Check handmade surfaces, readable organic silhouettes, purposeful composition, and a coherent palette. For luminous memory scenes, check translucent color layers and a restrained warm focal light; for cozy scenes, check warm painted forms and believable living spaces; for concept pages, check large readable subjects, aligned views, and structural consistency; for ink-mythic night, check expressive dark masses and a clear light focal point. Do not impose small characters or dark blue palettes on every deliverable. If two relevant checks fail, revise the prompt and retry once. Report visible limitations rather than claiming exact style reproduction.
 
 For a prompt template, material recipes, character rules, environment motifs, and a negative prompt, read [references/art-direction.md](references/art-direction.md).

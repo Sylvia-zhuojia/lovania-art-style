@@ -1,42 +1,97 @@
-# 发布与分享文案
+# 宣传图与分享文案
+
+[返回首页](../README.md) · [使用教程](USAGE.md)
 
 ## 主宣传语
 
-把喜欢的绘本美术，变成下一张画的创作方法。
+**把想象，画成一本绘本。**
+
+副标题：一套可复用的 AI 绘画 Skill，陪你画场景、造角色、设计生活里的小物。
+
+备用标题：
+
+- 给想象一个手绘的世界。
+- 从一间树洞厨房，到一片发光的海。
+- 下一位小旅人，由你来创造。
+
+## 宣传图下载
+
+| 图片 | 尺寸 | 推荐使用 |
+| --- | --- | --- |
+| [横版主图](../media/hero.jpg) | 1800 × 1000 | 仓库首页、文章头图、横版分享 |
+| [四方向作品总览](../media/gallery.jpg) | 1800 × 1370 | 介绍能力、展示实际生成结果 |
+| [竖版分享海报](../media/social-poster.jpg) | 1080 × 1500 | 社交平台图文、竖版分享 |
+
+![竖版分享海报](../media/social-poster.jpg)
+
+图片使用本项目实际生成的作品重新排版，中文文字独立排版。原始生成图和完整输入保存在 [examples](../examples/prompts.md)；官方原画未用作海报素材。
 
 ## GitHub 简介
 
-从 Lovania 公开美术中提炼的 AI 绘画 Skill：记忆海洋、绘本场景、角色与道具设定。含美术指引、提示词模板及两张生成示例。
+从 Lovania 公开美术中提炼的 AI 绘画 Skill：画环境、造角色、设计道具。四条美术方向、四张实测作品、完整提示词与安装教程。
 
 ## 短版分享
 
-把我喜欢的 Lovania 美术整理成了一份 AI 绘画 Skill。里面拆了角色轮廓、水彩笔触、配色、光线和构图，也附上了两张实际生成的环境图与设定页。想画自己的小世界，可以从这里挑一个方向试试。
+把想象，画成一本绘本。
+
+我把喜欢的 Lovania 美术拆成了一份 AI 绘画 Skill：透明水母云下的小旅人、植物学家的树洞厨房、角色与道具设定页、墨色夜景里的巨大生物，都可以从这里找到创作方向。
+
+放了 4 张实际生成作品、完整提示词和从安装到改图的教程。给它一个你想画的世界，试着画出第一张。
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
+
+配图建议：竖版海报 + 四方向作品总览。
 
 ## 长版分享
 
-太喜欢 Lovania 那种小角色走进巨大世界的感觉了。水面透着光，星星是暖的，很多地方还能看见手绘笔触。
+我想画一间长在树里的厨房。
 
-我把官网公开美术里的这些细节整理成了一个 AI 绘画 Skill，按记忆海洋、温暖立体绘本、手绘设定页和墨色神话夜景四个方向写下来。每个方向都有造型、配色、材质和构图建议，还配了可以修改的提示词。
+窗外刚下过雨，炉子上有一把黄色茶壶，一个戴叶帽的小园丁正在泡茶。画面要能看见纸的纹理，也要让人觉得，坐在这里喝杯茶应该很舒服。
 
-仓库里放了两张实际生成的图：一张是旅人与水母云的环境画，另一张是小生物和道具的设定页。图和完整提示词都能看，可以自己判断效果，也方便接着改。
+这个画面已经做出来了，放在 Lovania Art Style 仓库里。
 
-这是一个独立的美术学习项目。欢迎拿一个新角色或新场景来试，也欢迎告诉我哪些细节还差点意思。
+因为喜欢 Lovania 的公开美术，我把里面的角色轮廓、手绘笔触、配色、光线和场景构图整理成了一份 AI 绘画 Skill。现在有四个方向可以选：
+
+- 记忆海洋：画透光的水面、漂浮的云和旅途里的微光。
+- 温暖立体绘本：画小屋、花园、厨房和有生活气息的家具。
+- 手绘设定页：探索原创角色、表情、服装和旅行道具。
+- 墨色神话夜景：用大剪影、干刷和一盏小灯画出神秘感。
+
+仓库里有四张实际生成作品，每张都附完整输入。教程从安装写到调用，再到“太光滑怎么办”“三视图不一致怎么改”。你也可以不安装，直接拿提示词到自己的图像工具里试。
+
+这是一个独立的美术学习项目，仍有需要继续打磨的地方。希望它能帮你把脑海里那个小世界，画成第一张可以看见的作品。
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
+
+配图建议：横版主图 + 厨房原图 + 角色设定页 + 四方向作品总览。
 
 ## English
 
-Turn a love for storybook art into a brief for your next illustration.
+**Give your imagination a hand-painted world.**
 
-Lovania Art Style is an independent AI art skill studying Lovania’s public visual artwork. Explore four art directions with guidance on silhouettes, painted surfaces, palettes, lighting, and composition. Includes prompt templates and two generated examples with their full inputs.
+Lovania Art Style is an independent AI art skill built from a study of Lovania’s public artwork. Turn an idea into a concrete brief for a storybook environment, an original character, a prop sheet, or an atmospheric night scene.
+
+Explore four art directions through four actual generated examples, complete prompts, installation instructions, and practical iteration recipes. Bring a tree-house kitchen, a floating post office, or your next little traveler to life with your configured image tool.
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
 
-## 备用标题
+## 重新排版宣传图
 
-- 从记忆海洋到角色设定，把喜欢的绘本画风写成 Skill
-- 为下一位小旅人准备一份美术指引
+图片由 [scripts/build_promo.py](../scripts/build_promo.py) 使用 Pillow 合成，不需要再次调用图像 API。安装 Pillow 后，在仓库根目录运行：
 
-文案已经备好；此文件不表示已向社交平台发布。
+```bash
+python3 -m pip install Pillow
+python3 scripts/build_promo.py
+```
+
+默认读取 macOS 的宋体与黑体。其他系统需传入可用的中文字体文件，例如：
+
+```bash
+python3 scripts/build_promo.py \
+  --serif /path/to/chinese-serif.ttf --serif-index 0 \
+  --sans /path/to/chinese-sans.ttf --sans-index 0
+```
+
+脚本会重新生成 `media/` 中三张宣传图及四张压缩预览。不同字体会改变字宽，重新生成后需查看排版。仓库不分发系统字体。
+
+本文案可直接复制使用；没有代替你向社交平台发布。生成图片的使用说明见 [SOURCES.md](SOURCES.md#使用范围)。
