@@ -18,13 +18,14 @@
 
 | 图片 | 尺寸 | 推荐使用 |
 | --- | --- | --- |
-| [横版主图](../media/hero.jpg) | 1800 × 1000 | 仓库首页、文章头图、横版分享 |
-| [四方向作品总览](../media/gallery.jpg) | 1800 × 1370 | 介绍能力、展示实际生成结果 |
-| [竖版分享海报](../media/social-poster.jpg) | 1080 × 1500 | 社交平台图文、竖版分享 |
+| [横版主图](../media/paper-garden-cover.jpg) | 1800 × 1000 | 仓库首页、文章头图、横版分享 |
+| [竖版分享海报](../media/paper-garden-poster.jpg) | 1080 × 1500 | 社交平台图文、竖版分享 |
 
-![竖版分享海报](../media/social-poster.jpg)
+![竖版分享海报](../media/paper-garden-poster.jpg)
 
-图片使用本项目实际生成的作品重新排版，中文文字独立排版。原始生成图和完整输入保存在 [examples](../examples/prompts.md)；官方原画未用作海报素材。
+两张宣传图使用为本项目单独生成的「画桌上的纸艺花园」插画：画本、纸温室、颜料与植物。文字另行排版。生成时没有输入游戏图片，提示词也未要求复现任何游戏或角色。查看 [插画原文件](../media/source/paper-garden.png) 与 [完整生成提示词](../media/source/paper-garden-prompt.txt)。
+
+研究案例另见首页作品总览，宣传海报不再使用「旅人与水母云」画面。
 
 ## GitHub 简介
 
@@ -40,7 +41,7 @@
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
 
-配图建议：竖版海报 + 四方向作品总览。
+配图建议：新版纸艺花园竖版海报。
 
 ## 长版分享
 
@@ -63,7 +64,7 @@ https://github.com/Sylvia-zhuojia/lovania-art-style
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
 
-配图建议：横版主图 + 厨房原图 + 角色设定页 + 四方向作品总览。
+配图建议：新版纸艺花园横版主图或竖版海报。
 
 ## English
 
@@ -92,6 +93,6 @@ python3 scripts/build_promo.py \
   --sans /path/to/chinese-sans.ttf --sans-index 0
 ```
 
-脚本会重新生成 `media/` 中三张宣传图及四张压缩预览。不同字体会改变字宽，重新生成后需查看排版。仓库不分发系统字体。
+脚本会重新生成 `media/` 中两张宣传图、研究案例总览及四张压缩预览。不同字体会改变字宽，重新生成后需查看排版。仓库不分发系统字体。
 
 本文案可直接复制使用；没有代替你向社交平台发布。生成图片的使用说明见 [SOURCES.md](SOURCES.md#使用范围)。

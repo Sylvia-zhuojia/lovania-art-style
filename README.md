@@ -1,4 +1,4 @@
-![Lovania Art Style：把想象，画成一本绘本。](media/hero.jpg)
+![Lovania Art Style：把想象，画成一本绘本。](media/paper-garden-cover.jpg)
 
 # Lovania Art Style
 
@@ -84,12 +84,12 @@ git clone https://github.com/Sylvia-zhuojia/lovania-art-style.git \
 
 主宣传语：**把想象，画成一本绘本。**
 
-下载 [横版主图](media/hero.jpg) · [四方向作品图](media/gallery.jpg) · [竖版分享海报](media/social-poster.jpg)。[分享文案](docs/SHARE.md) 已备好短版、长版和英文版，可搭配图片使用。
+下载 [横版主图](media/paper-garden-cover.jpg) · [竖版分享海报](media/paper-garden-poster.jpg)。[分享文案](docs/SHARE.md) 已备好短版、长版和英文版，可搭配图片使用。
 
 <details>
 <summary>查看竖版分享海报</summary>
 
-<img src="media/social-poster.jpg" alt="Lovania Art Style 竖版宣传海报" width="540">
+<img src="media/paper-garden-poster.jpg" alt="Lovania Art Style 竖版宣传海报" width="540">
 
 </details>
 
