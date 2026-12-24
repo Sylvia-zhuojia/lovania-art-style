@@ -4,7 +4,7 @@
 
 ## 主宣传语
 
-**把想象，画成一本绘本。**
+**画出你的奇妙世界。**
 
 副标题：一套可复用的 AI 绘画 Skill，陪你画场景、造角色、设计生活里的小物。
 
@@ -18,12 +18,12 @@
 
 | 图片 | 尺寸 | 推荐使用 |
 | --- | --- | --- |
-| [横版主图](../media/paper-garden-cover.jpg) | 1800 × 1000 | 仓库首页、文章头图、横版分享 |
-| [竖版分享海报](../media/paper-garden-poster.jpg) | 1080 × 1500 | 社交平台图文、竖版分享 |
+| [横版主图](../media/petal-tailor-cover.jpg) | 1672 × 941 | 仓库首页、文章头图、横版分享 |
+| [竖版分享海报](../media/petal-tailor-poster.jpg) | 1080 × 1500 | 社交平台图文、竖版分享 |
 
-![竖版分享海报](../media/paper-garden-poster.jpg)
+![竖版分享海报](../media/petal-tailor-poster.jpg)
 
-两张宣传图使用为本项目单独生成的「画桌上的纸艺花园」插画：画本、纸温室、颜料与植物。文字另行排版。生成时没有输入游戏图片，提示词也未要求复现任何游戏或角色。查看 [插画原文件](../media/source/paper-garden.png) 与 [完整生成提示词](../media/source/paper-garden-prompt.txt)。
+两张宣传图使用为本项目单独生成的「花瓣裁缝」插画：小老鼠裁缝在巨大的鸢尾花瓣下，用金色丝线缝补裂口。文字另行排版。生成时没有输入游戏图片，提示词也未要求复现任何游戏或角色。查看 [插画原文件](../media/source/petal-tailor.png) 与 [完整生成提示词](../media/source/petal-tailor-prompt.txt)。
 
 研究案例另见首页作品总览，宣传海报不再使用「旅人与水母云」画面。
 
@@ -33,7 +33,7 @@
 
 ## 短版分享
 
-把想象，画成一本绘本。
+画出你的奇妙世界。
 
 我把喜欢的 Lovania 美术拆成了一份 AI 绘画 Skill：透明水母云下的小旅人、植物学家的树洞厨房、角色与道具设定页、墨色夜景里的巨大生物，都可以从这里找到创作方向。
 
@@ -41,7 +41,7 @@
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
 
-配图建议：新版纸艺花园竖版海报。
+配图建议：新版花瓣裁缝竖版海报。
 
 ## 长版分享
 
@@ -64,7 +64,7 @@ https://github.com/Sylvia-zhuojia/lovania-art-style
 
 https://github.com/Sylvia-zhuojia/lovania-art-style
 
-配图建议：新版纸艺花园横版主图或竖版海报。
+配图建议：新版花瓣裁缝横版主图或竖版海报。
 
 ## English
 

@@ -26,14 +26,14 @@
 
 四张图已逐张查看，覆盖本项目归纳的四条方向，但不足以证明能够全面或精确复现原作美术。尚未做多模型、多次生成的系统测试。环境图偏柔和水彩，部分原作更强调强烈明暗与混合笔触；设定页偏统一的浅色纸面，原作不同系列的画法和造型更丰富。新增厨房图能展示暖色生活场景，但仍偏柔和绘本；墨鲸图能展示大面积墨色、干刷与焦点反差。可继续沿这些差异调整。
 
-`media/gallery.jpg` 是上述四张生成案例的研究总览。新版宣传主图与竖版海报使用单独生成的「画桌上的纸艺花园」，不再使用「旅人与水母云」作为宣传主视觉。四张 JPG 单图预览仅用于减小文档加载体积；PNG 原始输出保持不变。合成脚本见 [build_promo.py](../scripts/build_promo.py)。
+`media/gallery.jpg` 是上述四张生成案例的研究总览。新版宣传主图与竖版海报使用单独生成的「花瓣裁缝」，不再使用「旅人与水母云」作为宣传主视觉。四张 JPG 单图预览仅用于减小文档加载体积；PNG 原始输出保持不变。合成脚本见 [build_promo.py](../scripts/build_promo.py)。
 
 ## 宣传插画记录
 
-- 原始输出：[paper-garden.png](../media/source/paper-garden.png)，实际尺寸 1672 × 941。
-- 完整输入：[paper-garden-prompt.txt](../media/source/paper-garden-prompt.txt)。
-- 使用 GPT Image 2、medium 质量、CC Switch direct-provider CLI，纯文本生成，没有输入游戏图片。提示词以画本、纸温室与颜料构成原创宣传概念，没有要求模仿特定游戏、角色或作品构图。
-- 宣传输出：[横版](../media/paper-garden-cover.jpg) / [竖版](../media/paper-garden-poster.jpg)，中文另行排版。
+- 原始输出：[petal-tailor.png](../media/source/petal-tailor.png)，实际尺寸 1672 × 941。
+- 完整输入：[petal-tailor-prompt.txt](../media/source/petal-tailor-prompt.txt)。
+- 使用 GPT Image 2、high 质量、CC Switch direct-provider CLI，纯文本生成，没有输入游戏图片。提示词以小老鼠裁缝、鸢尾花瓣与金色丝线构成原创宣传概念，没有要求模仿特定游戏、角色或作品构图。
+- 宣传输出：[横版](../media/petal-tailor-cover.jpg) / [竖版](../media/petal-tailor-poster.jpg)，中文另行排版。
 - 此图用于介绍创作工具，不计入四条游戏美术方向的验证示例。
 
 ## 使用范围
